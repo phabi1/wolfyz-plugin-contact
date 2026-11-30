@@ -34,6 +34,7 @@ $button_label = isset($attributes['buttonLabel']) ? sanitize_text_field((string)
         </label>
         <input type="text" name="website" class="wolf-contact-honeypot" tabindex="-1" autocomplete="off" />
         <input type="hidden" name="recipient" value="<?php echo esc_attr($recipient); ?>" />
+        <input type="hidden" name="recipient_signature" value="<?php echo esc_attr(wolf_contact_sign_recipient($recipient)); ?>" />
         <input type="hidden" name="nonce" value="<?php echo esc_attr(wp_create_nonce('wolf_contact_send')); ?>" />
         <input type="hidden" name="ajaxUrl" value="<?php echo esc_url(admin_url('admin-ajax.php')); ?>" />
         <button type="submit" class="wolf-contact-submit"><?php echo esc_html($button_label); ?></button>

@@ -10,6 +10,7 @@
       var message = form.querySelector('[name="message"]').value.trim();
       var website = form.querySelector('[name="website"]').value;
       var recipient = form.querySelector('[name="recipient"]').value;
+      var recipientSignature = form.querySelector('[name="recipient_signature"]').value;
       var nonce = form.querySelector('[name="nonce"]').value;
       var ajaxUrl = form.querySelector('[name="ajaxUrl"]').value;
 
@@ -30,6 +31,7 @@
       payload.append('message', message);
       payload.append('website', website);
       payload.append('recipient', recipient);
+      payload.append('recipient_signature', recipientSignature);
 
       fetch(ajaxUrl, {
         method: 'POST',
