@@ -1,0 +1,59 @@
+.wolf-contact-block {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 1.25rem;
+}
+
+.wolf-contact-title {
+  margin: 0 0 0.8rem;
+}
+
+
+.wolf-contact-form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.wolf-contact-form label {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.wolf-contact-form input,
+.wolf-contact-form textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  padding: 0.65rem 0.7rem;
+}
+
+.wolf-contact-submit {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: linear-gradient(140deg, #d90e1b, #ab0713);
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+}
+
+.wolf-contact-feedback {
+  margin: 0;
+  min-height: 1.5em;
+}
+
+.wolf-contact-feedback.is-error {
+  color: #ffb3ba;
+}
+
+.wolf-contact-honeypot {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+}
+
